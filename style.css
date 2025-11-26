@@ -1,0 +1,81 @@
+/* ---------------------------------------
+   RESET
+---------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #f8f9fa; 
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar-brand img {
+    width: 45px;
+}
+
+.nav-link {
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+table td,
+table th {
+    vertical-align: middle;
+}
+
+table th {
+    font-weight: bold;
+}
+
+.table .btn {
+    padding: 4px 6px;
+}
+
+
+.text-bg-success {
+    background-color: green !important;
+}
+
+.text-bg-danger {
+    background-color: red !important;
+}
+
+.text-bg-warning {
+    background-color: yellow !important;
+    color: #000 !important;
+}
+
+.card-header {
+    font-weight: bold;
+    background-color: white;
+}
+
+.card-body p {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+
+    .nav-link {
+        font-size: 12px;
+        margin-right: 6px;
+    }
+
+    h1.h3 {
+        font-size: 20px;
+    }
+
+    table td,
+    table th {
+        font-size: 14px;
+    }
+}
