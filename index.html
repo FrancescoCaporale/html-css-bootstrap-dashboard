@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link 
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+      rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Dashboard Libri</title>
+</head>
+
+<body class="bg-light">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-dark bg-dark px-3">
+        <div class="d-flex align-items-center gap-3">
+            <img src="img/duck.png" alt="Logo" width="50">
+            <span class="navbar-brand mb-0 h1">Catalogo Libri</span>
+        </div>
+
+        <button class="btn btn-outline-light d-md-none">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </nav>
+
+    <!-- CONTAINER PRINCIPALE -->
+    <div class="container-fluid mt-4">
+
+        <div class="row">
+
+            <!-- SEZIONE SINISTRA (TABELLA) -->
+            <div class="col-12 col-lg-8">
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="m-0 fw-bold">Catalogo Libri</h2>
+                    <button class="btn btn-primary">Aggiungi Libro</button>
+                </div>
+
+                <!-- TABELLA -->
+                <div class="table-responsive">
+                    <table class="table align-middle">
+                        <thead>
+                            <tr>
+                                <th>Titolo</th>
+                                <th>Data prestito</th>
+                                <th>Stato</th>
+                                <th>Azioni</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <!-- Riga 1 -->
+                            <tr>
+                                <td>I pilastri della terra</td>
+                                <td>-</td>
+                                <td>
+                                    <span class="badge text-bg-success">Disponibile</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-secondary"><i class="bi bi-pencil"></i></button>
+                                    <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
+                                </td>
+                            </tr>
+
+                            <!-- Riga 2 -->
+                            <tr>
+                                <td>I promessi sposi</td>
+                                <td>-</td>
+                                <td>
+                                    <span class="badge text-bg-success">Disponibile</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-secondary"><i class="bi bi-pencil"></i></button>
+                                    <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
+                                </td>
+                            </tr>
+
+                            <!-- Riga 3 -->
+                            <tr>
+                                <td>Il signore degli anelli</td>
+                                <td>18/10/2023</td>
+                                <td>
+                                    <span class="badge text-bg-warning">In prestito</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-secondary"><i class="bi bi-pencil"></i></button>
+                                    <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- SEZIONE DESTRA (TODO + FAQ) -->
+            <div class="col-12 col-lg-4 mt-4 mt-lg-0">
+
+                <!-- TODO -->
+                <div class="card mb-4">
+                    <div class="card-header fw-bold">
+                        Todo
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <input type="checkbox"> Chiamare segreteria
+                        </li>
+                        <li class="list-group-item">
+                            <input type="checkbox"> Mandare avvisi prestiti scaduti
+                        </li>
+                        <li class="list-group-item">
+                            <input type="checkbox"> Ordinare nuovi libri
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- FAQ -->
+                <div class="card">
+                    <div class="card-header fw-bold">
+                        F.A.Q.
+                    </div>
+
+                    <div class="accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Come aggiungere un nuovo libro?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Puoi farlo cliccando su “Aggiungi libro”.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Come posso accedere all'anagrafica utenti?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Tramite l'apposita sezione del menu.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Posso usare questa dashboard da mobile?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Certamente! È pienamente responsive.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOOTSTRAP 5 JS -->
+    <script 
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <link 
+      rel="stylesheet" 
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+</body>
+</html>
